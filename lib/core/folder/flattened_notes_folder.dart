@@ -93,11 +93,11 @@ class FlattenedNotesFolder with NotesFolderNotifier implements NotesFolder {
     notifyNoteRemoved(-1, note);
   }
 
-  Future<void> _noteModified(int _, Note note) async {
+  Future<void> _noteModified(int index, Note note) async {
     if (!_notes.containsKey(note.filePath)) {
       assert(
           false, '_noteModified called on a note NOT added ${note.filePath}');
-      _noteAdded(_, note);
+      _noteAdded(index, note);
       return;
     }
 
