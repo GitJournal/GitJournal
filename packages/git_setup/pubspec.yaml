@@ -3,10 +3,11 @@ description: Widgets to Hook up Git to any project
 version: 0.0.1
 
 environment:
-  sdk: ">=3.3.0 <4.0.0"
+  sdk: ">=3.6.0 <4.0.0"
   flutter: ">=3.19.6"
 
 publish_to: none
+resolution: workspace
 
 dependencies:
   dots_indicator: ^2.0.0

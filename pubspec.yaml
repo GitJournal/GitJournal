@@ -3,10 +3,13 @@ description: A Note Taking App Built on top of Git
 version: 1.90.0+10
 
 environment:
-  sdk: ">=3.3.0 <4.0.0"
+  sdk: ^3.9.0
   flutter: ">=3.41.5"
 
 publish_to: none
+
+workspace:
+  - packages/git_setup
 
 dependencies:
   android_x_storage: ^1.0.2
@@ -53,9 +56,9 @@ dependencies:
   git_setup:
     path: packages/git_setup
   google_api_availability: ^5.0.1
-  google_fonts: ^2.1.0
+  google_fonts: ^6.2.1
   hive: ^2.2.3
-  http: ^0.13.1
+  http: ^1.5.0
   icloud_documents_path:
     git: https://github.com/GitJournal/icloud_documents_path.git
   image_picker: ^0.8.4+1
@@ -112,6 +115,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   hive_generator_plus: ^5.0.0
+  melos: ^8.11.0
   process_run: ^0.12.3+2
   test:
   widgetbook:
@@ -145,3 +149,14 @@ flutter_icons:
   macos: true
   windows: false
   linux: false
+
+melos:
+  repository: https://github.com/GitJournal/GitJournal
+  useRootAsPackage: true
+
+  ide:
+    intellij: false
+
+  scripts:
+    analyze:
+      exec: flutter analyze .
